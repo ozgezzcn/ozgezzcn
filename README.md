@@ -3,16 +3,16 @@
   <img alt="Özgenur Özcan, Software Engineer, C# and .NET backend" src="assets/header-light.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://ozgenurozcan.pages.dev"><b>Explore my portfolio →</b></a> &nbsp;·&nbsp; <a href="https://ozgenurozcan.pages.dev/#lab">Engineering Lab</a> &nbsp;·&nbsp; <a href="https://ozgenurozcan.pages.dev/#work-studies">Case studies</a></p>
+<p align="center"><a href="https://ozgenurozcan.com"><b>Explore my portfolio →</b></a> &nbsp;·&nbsp; <a href="https://ozgenurozcan.com/#lab">Engineering Lab</a> &nbsp;·&nbsp; <a href="https://ozgenurozcan.com/#work-studies">Case studies</a></p>
 
 Software engineer with 4+ years of experience in C# and .NET, building cybersecurity products. Mostly backend: Web APIs, event-driven services and the SDKs other teams build on, with full-stack work in Blazor.
 
 ### Engineering studies
 
-- **[Engineering Lab](https://ozgenurozcan.pages.dev/#lab)**: a partitioned event pipeline that runs in your browser. Break it with the controls and watch how it recovers.
-- **[Event-driven alert processing](https://ozgenurozcan.pages.dev/work/event-driven-alert-processing/)** (proof of concept): .NET 10 workers on NATS JetStream with explicit acknowledgement, failover, bounded retries and a dead-letter queue. In the one worker-failure scenario that was tested (20,000 events), no alert was lost or duplicated. The result describes that test run, not a general guarantee.
-- **[Hybrid cloud UI architecture](https://ozgenurozcan.pages.dev/work/hybrid-cloud-ui-architecture/)** (proof of concept): a measured Blazor WebAssembly prototype calling on-premises ASP.NET Core APIs, to weigh security, versioning and Azure cost.
-- **[Mini Kibana](https://ozgenurozcan.pages.dev/work/mini-kibana/)** and **[SIEM frontend](https://ozgenurozcan.pages.dev/work/siem-frontend/)**: log search and aggregation in Blazor over Elasticsearch, and security-event views in React.
+- **[Engineering Lab](https://ozgenurozcan.com/#lab)**: a partitioned event pipeline that runs in your browser. Break it with the controls and watch how it recovers.
+- **[Event-driven alert processing](https://ozgenurozcan.com/work/event-driven-alert-processing/)** (proof of concept): .NET 10 workers on NATS JetStream with explicit acknowledgement, failover, bounded retries and a dead-letter queue. In the one worker-failure scenario that was tested (20,000 events), no alert was lost or duplicated. The result describes that test run, not a general guarantee.
+- **[Hybrid cloud UI architecture](https://ozgenurozcan.com/work/hybrid-cloud-ui-architecture/)** (proof of concept): a measured Blazor WebAssembly prototype calling on-premises ASP.NET Core APIs, to weigh security, versioning and Azure cost.
+- **[Mini Kibana](https://ozgenurozcan.com/work/mini-kibana/)** and **[SIEM frontend](https://ozgenurozcan.com/work/siem-frontend/)**: log search and aggregation in Blazor over Elasticsearch, and security-event views in React.
 
 ### Featured projects
 
@@ -31,11 +31,11 @@ Offline-first side projects built with React Native, Expo, TypeScript and SQLite
   </tr>
 </table>
 
-**[Keşfiyat](https://github.com/ozgezzcn/kesfiyat)**: measurements, quotes and payments for tradespeople. Money is stored as integers (kuruş) and rates in basis points, so totals never drift through floating-point rounding. [Demo](https://kesfiyat.kesfiyat.workers.dev) · [Case study](https://ozgenurozcan.pages.dev/work/kesfiyat/)
+**[Keşfiyat](https://github.com/ozgezzcn/kesfiyat)**: measurements, quotes and payments for tradespeople. Money is stored as integers (kuruş) and rates in basis points, so totals never drift through floating-point rounding. [Demo](https://kesfiyat.ozgenurozcan.com) · [Case study](https://ozgenurozcan.com/work/kesfiyat/)
 
-**[Walio](https://github.com/ozgezzcn/walio)**: monthly budgeting and expense tracking. Dependencies point one way, from app to features to data to domain, and an ESLint rule enforces it. [Demo](https://walio.kesfiyat.workers.dev) · [Case study](https://ozgenurozcan.pages.dev/work/walio/)
+**[Walio](https://github.com/ozgezzcn/walio)**: monthly budgeting and expense tracking. Dependencies point one way, from app to features to data to domain, and an ESLint rule enforces it. [Demo](https://walio.ozgenurozcan.com) · [Case study](https://ozgenurozcan.com/work/walio/)
 
-**[Kelmino](https://github.com/ozgezzcn/kelmino)**: a daily word puzzle in English and Turkish. The game engine is plain TypeScript with no UI dependencies, and each database migration runs in a transaction. [Demo](https://kelmino.kesfiyat.workers.dev) · [Case study](https://ozgenurozcan.pages.dev/work/kelmino/)
+**[Kelmino](https://github.com/ozgezzcn/kelmino)**: a daily word puzzle in English and Turkish. The game engine is plain TypeScript with no UI dependencies, and each database migration runs in a transaction. [Demo](https://kelmino.ozgenurozcan.com) · [Case study](https://ozgenurozcan.com/work/kelmino/)
 
 ### Experience
 
@@ -56,4 +56,4 @@ Representative model for illustration only. It is not the architecture of Infras
 
 ---
 
-[Portfolio](https://ozgenurozcan.pages.dev) · [LinkedIn](https://www.linkedin.com/in/ozgezzcn/) · Ankara, Türkiye
+[Portfolio](https://ozgenurozcan.com) · [LinkedIn](https://www.linkedin.com/in/ozgezzcn/) · Ankara, Türkiye
