@@ -7,6 +7,20 @@
 
 Software engineer with 4+ years of experience in C# and .NET, building cybersecurity products. Mostly backend: Web APIs, event-driven services and the SDKs other teams build on, with full-stack work in Blazor.
 
+### Featured .NET project: TelemGrid
+
+<p align="center">
+  <a href="https://github.com/ozgezzcn/telemgrid-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ozgezzcn/telemgrid-showcase/main/docs/screenshots/03-field-discovery-dark.png"><img alt="TelemGrid Logs Explorer: severity histogram, field discovery with exact counts and structured log results (synthetic data)" src="https://raw.githubusercontent.com/ozgezzcn/telemgrid-showcase/main/docs/screenshots/02-logs-explorer-light.png" width="860"></picture></a>
+</p>
+
+**[TelemGrid](https://github.com/ozgezzcn/telemgrid-showcase)**: a self-hosted observability and security analytics platform for logs, metrics, traces, detection rules mapped to MITRE ATT&CK, incidents and explainable statistical anomaly signals.
+- **Stack:** C#, .NET 10 and ASP.NET Core, NATS JetStream, OpenSearch, PostgreSQL, React and TypeScript.
+- **Pipeline:** at-least-once ingest with idempotent indexing, bounded retries and a dead-letter queue.
+- **Access:** multi-tenant isolation and role-based access enforced on the server.
+- **Status:** personal project, v0.3.0 release candidate; not deployed to production, synthetic data only. The source code is private.
+
+[Showcase](https://github.com/ozgezzcn/telemgrid-showcase) · [Case study and demo video](https://ozgenurozcan.com/work/telemgrid/) · [Vaka çalışması (TR)](https://ozgenurozcan.com/tr/work/telemgrid/)
+
 ### Engineering studies
 
 - **[Engineering Lab](https://ozgenurozcan.com/#lab)**: a partitioned event pipeline that runs in your browser. Break it with the controls and watch how it recovers.
